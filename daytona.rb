@@ -1,22 +1,22 @@
 class Daytona < Formula
   desc "Daytona CLI"
   homepage "https://daytona.io"
-  version "2.3.0"
+  version "2.4.0"
   conflicts_with "daytona-alpha", because: "both install the `daytona` binary"
   conflicts_with "daytona-rc", because: "both install the `daytona` binary"
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/daytona/clients/releases/download/v#{version}/daytona-darwin-arm64"
-    sha256 "ba6c1cfc857e996a7156327e9dcef568849b2995c499e88854e7f9cc3236ba55"
+    sha256 "a4eff028bb15b99e18d70dc31e6244060bed88359fd5c18d0e2e6316d3951138"
   elsif OS.mac? && Hardware::CPU.intel?
     url "https://github.com/daytona/clients/releases/download/v#{version}/daytona-darwin-amd64"
-    sha256 "3297d1b95d3122f5e013280970f380308006590b7669c6835b5a2c82458d4712"
+    sha256 "005a046fd0ab8c1f4f27b49966e76b9a302c178f994d49ebe5c2bac3d40bffb4"
   elsif OS.linux? && Hardware::CPU.intel?
     url "https://github.com/daytona/clients/releases/download/v#{version}/daytona-linux-amd64"
-    sha256 "be72c361160052ca08f777748bf7a545172dbaee552b18b9b350cb06dd95c60b"
+    sha256 "be54e44b7988a17df7e6d1e797ed23f9adfbcdf726e307ccd7139897eed4c85c"
   elsif OS.linux? && Hardware::CPU.arm?
     url "https://github.com/daytona/clients/releases/download/v#{version}/daytona-linux-arm64"
-    sha256 "9857f2fb52e8d5d1dab029902b7e5b78cbff91fce4247566f0eda24ab8796126"
+    sha256 "8b4ef357874f5a7e338e7cb1900e771e5c8e5cd38fea1a1244426f809762ab68"
   else
     odie "Unsupported OS/ARCH combination"
   end
