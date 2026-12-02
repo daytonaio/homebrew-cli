@@ -1,20 +1,20 @@
 class DaytonaV0 < Formula
   desc "Daytona CLI 0.x line (installs as `daytona-v0`, alongside the `daytona` formula)"
   homepage "https://daytona.io"
-  version "0.234.1"
+  version "0.234.2"
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/daytona/clients/releases/download/v#{version}/daytona-v0-darwin-arm64"
-    sha256 "611fe4ea26006390116dc17f764464a2c3e0254ce43a2bdffca332d9f0c9126a"
+    sha256 "3ebea2cc167919f30ff672634413e986a9e4d5f39273f495c3ef0c6dc80554bc"
   elsif OS.mac? && Hardware::CPU.intel?
     url "https://github.com/daytona/clients/releases/download/v#{version}/daytona-v0-darwin-amd64"
-    sha256 "873078c43aafb4da649465868251bfea839585cec5de176fd89b87718cd3f1d9"
+    sha256 "a838f4b36bf93ada7b6a7ab4f76d1a34e54eb1731d8025f84419c35c1590051f"
   elsif OS.linux? && Hardware::CPU.intel?
     url "https://github.com/daytona/clients/releases/download/v#{version}/daytona-v0-linux-amd64"
-    sha256 "18398ad6ea75055c825d1d04d8ab1ad02193962dfa49abfc09e3fcbd49551fdb"
+    sha256 "111cb3418b856900614bb065312097e061aaa1d2f34caba0cdeba423bc52b160"
   elsif OS.linux? && Hardware::CPU.arm?
     url "https://github.com/daytona/clients/releases/download/v#{version}/daytona-v0-linux-arm64"
-    sha256 "adfa37d445d68df84fca660a06e556bc9248902ae5ae7f003f3e77f8d10da47a"
+    sha256 "5a731a7a2c05b8fa188c57495453f95c1afe55717a12830eb8077da82c7489f8"
   else
     odie "Unsupported OS/ARCH combination"
   end
